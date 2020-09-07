@@ -1,1 +1,1 @@
-Manage allowed values
+# Manage allowed values
