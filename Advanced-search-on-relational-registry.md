@@ -1,1 +1,1 @@
-Advanced search on relational registry
+relational registry
