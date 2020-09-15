@@ -3,7 +3,7 @@ for this project, the purpose is to connect alix to taphandle and for each table
 
 1-connect alix to taphandle:  done!
 2-show a button who can launch  alix every single  table who have position coordonnate: done!
-3-
+3-Loading the firt position of every single table who has position coordonnate : done ! 
 
 
 
