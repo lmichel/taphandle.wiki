@@ -12,3 +12,8 @@ for this project, the purpose is to connect alix to taphandle and for each table
 
 Difficulties to Remouve the button when we want load somme table who doesn't have position coordonnate:  in progress!
 Difficulties to display the button only once when loading different tables that have position coordinates: in progress!
+
+**# solution found **
+Display the button beford the end of  title of every component that have table who has position coordonnate: done!
+the modified files are in **taphandle project>webcomponent>javascript>resultpaneView.js**
+
