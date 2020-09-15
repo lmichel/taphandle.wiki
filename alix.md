@@ -1,4 +1,6 @@
+
 # Alix
+
 for this project, the purpose is to connect alix to taphandle and for each table who have position coordonnate in taphandle, give the possibility to show a button who can launch  alix and when  alix is launched, we can use it to get order position of table in taphandle.
 
 1-connect alix to taphandle:  done!
