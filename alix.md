@@ -9,6 +9,8 @@ for this project, the purpose is to connect alix to taphandle and for each table
 
 3-Loading the firt position of every single table who has position coordonnate : done ! 
 
+4-Display the positions of a table containing coordinates taphandle position on alix and at each move on alix, display the new coordinates
+
 
 
 
