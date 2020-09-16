@@ -11,7 +11,9 @@ for this project, the purpose is to connect alix to taphandle and for each table
 
 4-Display the positions of a table containing coordinates taphandle position on alix and at each move on alix, display the new coordinates
 the modified file is in **Alix project>webcomponent>demo>alixTproReady.js**
-
+ 
+To do that, we have use *curl* to verfied and get the correct url by typind in the terminal :
+> curl --head -X POST 'http://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/tap/sync?RUNID=TapHandle-betacadc;ivoa;ObsCore&PHASE=RUN&REQUEST=doQuery&LANG=ADQL&QUERY=SELECT++TOP+100++*%0AFROM+ivoa.ObsCore%0A'
 
 
 
