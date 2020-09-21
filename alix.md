@@ -10,10 +10,14 @@ for this project, the purpose is to connect alix to taphandle and for each table
 3-Loading the firt position of every single table who has position coordonnate : done ! 
 
 4-Display the positions of a table containing coordinates taphandle position on alix and at each move on alix, display the new coordinates
-the modified file is in **Alix project>webcomponent>demo>alixTproReady.js**
+the modified file is in **Alix project>webcomponent>demo>alixTproReady.js**: done!
  
-To do that, we have use *curl* to verfied and get the correct url by typind in the terminal :
+To do this, we have used *curl* to verfied and get the correct url by typind in the terminal :
 > curl --head -X POST 'http://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/tap/sync?RUNID=TapHandle-betacadc;ivoa;ObsCore&PHASE=RUN&REQUEST=doQuery&LANG=ADQL&QUERY=SELECT++TOP+100++*%0AFROM+ivoa.ObsCore%0A'
+
+5- Modified the Alix API file to give the possibility to enter a URL and the name of a table to display on alix the positions of this table. : done !
+
+To do this we created a file alixCACDReady.js in alix and we loaded this file in alixapi.html.
 
 
 
@@ -21,6 +25,8 @@ To do that, we have use *curl* to verfied and get the correct url by typind in t
 
 Difficulties to Remouve the button when we want load somme table who doesn't have position coordonnate:  in progress!
 Difficulties to display the button only once when loading different tables that have position coordinates: in progress!
+
+Some Bugs have been encountered when loading some tables in tabhandle, especially the XMM ObsCore10 table.
 
 **# solution found **
 
