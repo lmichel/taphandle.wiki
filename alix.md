@@ -27,6 +27,8 @@ Difficulties to Remouve the button when we want load somme table who doesn't hav
 Difficulties to display the button only once when loading different tables that have position coordinates: in progress!
 
 Some Bugs have been encountered when loading some tables in tabhandle, especially the XMM ObsCore10 table.
+The 64 base is not yet implement in gavo an simbad database so we can't display their position table in alix app.
+we have just displaying a message to sho user that the services is not yet implement went cliking on each table.
 
 **# solution found **
 
