@@ -1,4 +1,12 @@
 Pour ce jour l'objectif était de créer un objet singleton qui devais prendre en compte toutes les actions précédemment implémentées dans AlixApiReady puis a chaque fois qu'on voudra exécuter une action, faire appel a une fonction de cet objet pour exécuter l'action en question
-chose qui à été fait en par le singleton de nom alixApi.
-la seconde chose était de netoyer et commenter le code ajouter puis mettre à jour la page html d'alix
+chose qui à été fait par le singleton de nom alixApi.
+En effet, alixapi est un objet qui  regroupe toutes les fonctions nécessaire pour l’exécution d'une action  sur Alix comme par exemple l'affichage des résultat d'une requête faite sur une table d'une des bases de données TabHandle sur l'interface d’Alix. 
+les différent essais effectués ont été fait sur les base de données 3XMMDR8 et CACD. Et donc après que ces test on fonctionnés, on à fais une mise à jour de la page d'accueil de Alix notamment la page demo.js pour indiquer aux utilisateur la nouvelles façon de configurer Alix et les exemples de requêtes à faire.
+
+La connexion entre la  nouvelle api conçu à également été faite avec l'application TabHandle mais toutes fois, des problèmes persiste encore lorsque nous essayons de recharger la masterRessource. Ces problèmes sont actuellement entrain d’être vérifiés et corrigés progressivement.
+
+                         Problèmes rencontrés:
+Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notament le format=votable/td dans l'url de notre requette pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parament celui qui permettra de convertire le résultat obtenu afin de pouvoir l'afficher sur alix
+
+la seconde chose était de nettoyer et commenter le code ajouter puis mettre à jour la page html d'alix
 chose faite également
