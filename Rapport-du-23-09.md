@@ -4,6 +4,8 @@ En effet, alixapi est un objet qui  regroupe toutes les fonctions nécessaire po
 les différent essais effectués ont été fait sur les base de données 3XMMDR8 et CACD. Et donc après que ces test on fonctionnés, on à fais une mise à jour de la page d'accueil de Alix notamment la page demo.js pour indiquer aux utilisateur la nouvelles façon de configurer Alix et les exemples de requêtes à faire.
 
 La connexion entre la  nouvelle api conçu à également été faite avec l'application TabHandle mais toutes fois, des problèmes persiste encore lorsque nous essayons de recharger la masterRessource. Ces problèmes sont actuellement entrain d’être vérifiés et corrigés progressivement.
+La solution au problème de la masterRessource à été trouvée donc nous pouvons mainetenant afficher sur taphandle les résultats de nos tables. des fonctions telles que ## shopPopupData  et ## initialiseData on été developpées dans notre nouveau fichier AlixApi pour résoudre le problème.
+Nous essyons donc de généraliser cette solution en utilisant les informations que contient le nodekey parant pour chaque base de données!
 
                          Problèmes rencontrés:
 Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notament le format=votable/td dans l'url de notre requette pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parament celui qui permettra de convertire le résultat obtenu afin de pouvoir l'afficher sur alix
