@@ -5,11 +5,14 @@ les différent essais effectués ont été fait sur les base de données 3XMMDR8
 
 La connexion entre la  nouvelle api conçu à également été faite avec l'application TabHandle mais toutes fois, des problèmes persiste encore lorsque nous essayons de recharger la masterRessource. Ces problèmes sont actuellement entrain d’être vérifiés et corrigés progressivement.
 La solution au problème de la masterRessource à été trouvée donc nous pouvons mainetenant afficher sur taphandle les résultats de nos tables. des fonctions telles que ## shopPopupData  et ## initialiseData on été developpées dans notre nouveau fichier AlixApi pour résoudre le problème.
-- Nous essayons de faire une synchronisation entre le bouton de chargement d'alix et ceux situés dans la table.
-- Nous essyons donc de généraliser cette solution en utilisant les informations que contient le nodekey parant pour chaque base de données!
+- Nous essayons de faire une synchronisation entre le bouton de chargement d'alix et ceux situés dans la table.(fait)
+- Nous essyons donc de généraliser cette solution en utilisant les informations que contient le nodekey parant pour chaque base de données!(fait)
+- Nous avons également décider de faire un affichage de la région. Le problème qui survenait ici fut celui des différent points que constitue une région notemment sur 3XMM par exemple ou les régions ne sont définit que par deux points et donc le résultat obtenus ici est juste une droite.Cependant nos tests ce sont fait sur cacd qui possède beaucoup plus de points pour définir une région. Nous avons bien réussir à ressortir la région mais un problème persiste toujours au niveau du zoom par defaut. celui-ci nous permettra d'avoir un aspect visuel plus clair et plus précis de la région définie.
 
                          Problèmes rencontrés:
 Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notament le format=votable/td dans l'url de notre requette pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parament celui qui permettra de convertire le résultat obtenu afin de pouvoir l'afficher sur alix
+
+
 
 la seconde chose était de nettoyer et commenter le code ajouter puis mettre à jour la page html d'alix
 chose faite également
