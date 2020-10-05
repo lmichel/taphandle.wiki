@@ -9,6 +9,9 @@ La solution au problème de la masterRessource à été trouvée donc nous pouvo
 - Nous essyons donc de généraliser cette solution en utilisant les informations que contient le nodekey parant pour chaque base de données!(fait)
 - Nous avons également décider de faire un affichage de la région. Le problème qui survenait ici fut celui des différent points que constitue une région notemment sur 3XMM par exemple ou les régions ne sont définit que par deux points et donc le résultat obtenus ici est juste une droite.Cependant nos tests ce sont fait sur cacd qui possède beaucoup plus de points pour définir une région. Nous avons bien réussir à ressortir la région mais un problème persiste toujours au niveau du zoom par defaut. celui-ci nous permettra d'avoir un aspect visuel plus clair et plus précis de la région définie.
 
+- Le Test peut actuellement se faire sur toutes les base de données car fonction à été ecrite << testFigure >> qui permet de vérififier le nombre de points(coordonnées que contient notre tableaux de coordonnées) et retourne le type de figure en question.
+- Le problème de zoom par défaut à également été résolu en modifiant la fonction setRefferenceView du fichier AladinLite_v. En calculant la taille par défaut de notre ecran d'alix on retourne le zoom qui va bien.
+
                          Problèmes rencontrés:
 Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notament le format=votable/td dans l'url de notre requette pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parament celui qui permettra de convertire le résultat obtenu afin de pouvoir l'afficher sur alix
 
