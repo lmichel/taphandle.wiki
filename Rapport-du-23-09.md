@@ -18,6 +18,8 @@ Des problèmes on été rencontré lors du test sur les base de données SIMBAD 
 
 Le problème de la format de table persiste toujours sur certaine tables tel que les tables de la base de données Simbad par exemple. ce qui empêche d'avoir un résultat lisible. 
 
+Aussi pour le tracer des régions, il faut distinguer un cas particulier qui est celui du cercle . là aussi nous somme entrain de modifier le pour pouvoir tracer ce type de région.
+
 
 
 la seconde chose était de nettoyer et commenter le code ajouter puis mettre à jour la page html d'alix
