@@ -14,11 +14,11 @@ La solution au problème de la masterRessource à été trouvée donc nous pouvo
 - on peut à présent tracer et ou éffacer des régions. pour faire ceci nous avons crée une fonction <<removeAllLayers>> dans aladinLite_v que nous appelons dans la fonction <<removePolygone>> de alixApi afin d’effacer nos régions. 
 
                          Problèmes rencontrés:
-Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notamment le format=votable/td dans l'url de notre requette pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parementent celui qui permettra de convertir le résultat obtenu afin de pouvoir l'afficher sur Alix.
+Des problèmes on été rencontré lors du test sur les base de données SIMBAD et GAVO par exemple et la source majeur de ces problèmes est du au fait que ces bases de données sont encodées en base 64 d'ou le résultats fournis est un résultat qui reste à traiter. Pour l'instant nous essayons de passer un paramètre notamment le format=votable/td dans L’URL de notre requête pour voir si l'on obtient un résultat satisfaisant car ce paramètre est à parementent celui qui permettra de convertir le résultat obtenu afin de pouvoir l'afficher sur Alix.
 
 Le problème de la format de table persiste toujours sur certaine tables tel que les tables de la base de données Simbad par exemple. ce qui empêche d'avoir un résultat lisible. 
 
-Aussi pour le tracer des régions, il faut distinguer un cas particulier qui est celui du cercle . là aussi nous somme entrain de modifier le pour pouvoir tracer ce type de région.
+Aussi pour le tracer des régions, il faut distinguer un cas particulier qui est celui du cercle . là aussi nous somme entrain de modifier le pour pouvoir tracer ce type de région.   (Problème résolu on peut actuellement tracé toutes sorte de région cercle comme polygone.)
 
 
 
