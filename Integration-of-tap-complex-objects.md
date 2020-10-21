@@ -22,4 +22,6 @@ Une fois que la requete à été correctement recuperée, il est donc question q
 
 Après que tout ceci fonctionne, nous devons généraliser notre code et faire en sorte que celui-ci fonctionne pour toutes les bases de données choisit pour effectuer les Test. 
 
+Tous pour l'instant sur le point de fonctionner mais un problème de <<from origin 'null' has been blocked by CORS policy: Cross origin>> survient
+
 Apres que tous sera fonctionnel, il faudra voir la possibilité d'ajout des contraintes aux requetes.
