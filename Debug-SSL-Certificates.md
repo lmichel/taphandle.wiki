@@ -24,3 +24,5 @@ with java.util.IllegalFormatConversionException: d != java.lang.String
 - Use `changeit` as password (as Chatgpt said)
 - Answer `yes` to the trust question
 - restart Tomcat
+
+More radical, the `TapAccess` has a static method (disableCertifs) that can be called before opening URL connections
